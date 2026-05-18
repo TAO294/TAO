@@ -31,9 +31,6 @@ I enjoy uncovering patterns, solving problems and presenting insights in a clear
  
 ## 🌱 Currently Learning
 
-
-## 🛠️ Technical Skillset
-
 - Power BI Dashboard development
 - SQL for Data Querying
 - Data Cleaning and Data Visualization techniques
@@ -44,6 +41,9 @@ I enjoy uncovering patterns, solving problems and presenting insights in a clear
 - Problem Solving
 - Attention to Detail
 - Communication]
+
+
+## 🛠️ Technical Skillset
 
 <!-- This section uses Shields.io badges. You can customize them or create your own!-->
 
