@@ -8,8 +8,7 @@
 
 <!-- 🔗 Update these links with your own social media and contact information -->
 <p align="center">
-  <a href="https://linkedin.com/in/your-profile-url"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="https://youtube.com/your-channel-url"><img src="https://img.shields.io/badge/YouTube-My_Channel-red?style=for-the-badge&logo=youtube"></a>
+  <a href="https://www.linkedin.com/in/kareem-taofeek-5b7804320"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
   <a href="mailto:kareemtaofeek29@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
 </p>
 
@@ -29,7 +28,10 @@ I enjoy uncovering patterns, solving problems and presenting insights in a clear
 - **Project B:** [Brief, one-line description of another project, e.g., Creating an interactive marketing dashboard in Power BI.]
 - **Content Creation:** [e.g., Developing new tutorials on data visualization for my YouTube channel.]
 
-## 🌱 Currently Learning 
+## 🌱 Currently Learning
+
+
+## 🛠️ Technical Skillset
 
 - Power BI Dashboard development
 - SQL for Data Querying
@@ -41,8 +43,6 @@ I enjoy uncovering patterns, solving problems and presenting insights in a clear
 - Problem Solving
 - Attention to Detail
 - Communication]
-
-## 🛠️ Technical Skillset
 
 <!-- This section uses Shields.io badges. You can customize them or create your own!-->
 
